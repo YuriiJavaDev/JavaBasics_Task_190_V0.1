@@ -1,4 +1,4 @@
-# User Registry Manager (JavaBasics_Task_189_V0.1)
+# User Registry Manager (JavaBasics_Task_190_V0.1)
 
 ## 📖 Description
 This project demonstrates how to manage a simple user database using `HashMap`. It specifically focuses on the `remove()` method, which is essential for deleting data based on a unique key. The program confirms successful deletion by attempting to retrieve the removed record and verifying it returns `null`.
